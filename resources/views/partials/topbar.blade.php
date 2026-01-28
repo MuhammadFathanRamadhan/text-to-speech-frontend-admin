@@ -1,9 +1,9 @@
 <header id="header" class="header fixed-top d-flex align-items-center">
 
     <div class="d-flex align-items-center justify-content-between">
-      <a href="index.html" class="logo d-flex align-items-center">
-        {{-- <img src="assets/img/logo.png" alt=""> --}}
-        <span class="d-none d-lg-block">Hero ML</span>
+      <a href="#" class="logo d-flex align-items-center">
+        <img src="{{ 'assets/img/e-reader.png' }}" alt="">
+        <span class="d-none d-lg-block">E-Reader</span>
       </a>
       <i class="bi bi-list toggle-sidebar-btn"></i>
     </div><!-- End Logo -->
@@ -18,7 +18,6 @@
         <li class="nav-item dropdown pe-3">
 
           <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
-            <img src="" alt="Profile" class="rounded-circle">
             <span class="d-none d-md-block dropdown-toggle ps-2">Admin</span>
           </a><!-- End Profile Iamge Icon -->
 

@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Hero-Ml</title>
+  <title>E-Reader</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -46,9 +46,10 @@
             <div class="col-lg-4 col-md-6 d-flex flex-column align-items-center justify-content-center">
 
               <div class="d-flex justify-content-center py-4">
-                <a href="index.html" class="logo d-flex align-items-center w-auto">
-                  <span class="d-none d-lg-block">Hero Mobile Legends</span>
-                </a>
+                <img src="{{ './assets/img/e-reader.png' }}" width="150" alt="">
+                {{-- <a href="index.html" class="logo d-flex align-items-center w-auto">
+                  <span class="d-none d-lg-block">E-Reader</span>
+                </a> --}}
               </div><!-- End Logo -->
 
               <div class="card mb-3">

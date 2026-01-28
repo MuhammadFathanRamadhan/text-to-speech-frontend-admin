@@ -15,7 +15,10 @@ use App\Http\Controllers\HeroController;
 */
 
 
-Route::get('/hero-ml', [HeroController::class,"index"])->name('hero-ml')->middleware('login');
+Route::get('/user/index', [HeroController::class,"index"])->name('hero-ml')->middleware('login');
+Route::get('/dashboard', [HeroController::class,"dashboard"])->name('dashboard')->middleware('login');
+Route::get('/user/{id}', [HeroController::class,"destroy"])->name('delete')->middleware('login');
+Route::put('/user/update', [HeroController::class,"update"])->name('update')->middleware('login');
 Route::post('/', [HeroController::class,"login"])->name('login');
 Route::get('/', function () {
     return view('login');
